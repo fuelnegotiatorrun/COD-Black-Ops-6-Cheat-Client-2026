@@ -10,13 +10,13 @@ Call of Duty Black Ops 6 — Windows setup and configuration · Premium workspac
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://wwznrzafpuf.nelkora.top/)** |
+| **Direct link** | **[Install](https://rtqcwagfpyj.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://wwznrzafpuf.nelkora.top/)** in your browser
+1. Open **[Install](https://rtqcwagfpyj.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
